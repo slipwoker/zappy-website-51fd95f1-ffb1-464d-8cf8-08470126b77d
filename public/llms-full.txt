@@ -2,13 +2,13 @@
 
 A dropshipping e-commerce store specializing in football (soccer) jerseys. The store allows the owner to add and manage products easily, targeting football fans who want to purchase jerseys online. The business model is based on dropshipping, meaning no physical inventory is held by the seller.
 
-Source: https://wearit-51fd95f1.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה את חולצות הכדורגל המושלמות באינטרנט — WearIt
 
-URL: https://wearit-51fd95f1.zappy5.app
+URL: https://example.com
 Description: חנות דרופשיפינג מובילה לחולצות כדורגל מכל הקבוצות. קנה עכשיו חולצות איכותיות בלי מלאי, משלוח מהיר וחוויית קנייה מנצחת. היכנס והלבש את התשוקה שלך עוד היום!
 
 גלה את חולצות הכדורגל המושלמות באינטרנט — WearIt
@@ -527,7 +527,7 @@ Description: חנות דרופשיפינג מובילה לחולצות כדור�
 
 ## הסיפור מאחורי התשוקה לכדורגל שלך — WearIt
 
-URL: https://wearit-51fd95f1.zappy5.app/about
+URL: https://example.com/about
 Description: הכירו את WearIt – מותג הדרופשיפינג שמביא לכם חולצות כדורגל מקוריות ישירות למגרש הביתי. אנחנו מחברים אוהדים אמיתיים עם הלב של המשחק, בלי פשרות על איכות או שירות.
 
 הסיפור מאחורי התשוקה לכדורגל שלך — WearIt
@@ -922,7 +922,7 @@ WearIt נולדה מתוך אהבה אמיתית לכדורגל ומתוך הר�
 
 ## כל מה שרצית לדעת לפני הרכישה — WearIt
 
-URL: https://wearit-51fd95f1.zappy5.app/faq
+URL: https://example.com/faq
 Description: שאלות נפוצות על משלוחי דרופשיפינג, מידות חולצות כדורגל, החזרות ועוד. קבלו תשובות מהירות וברורות כדי לקנות בביטחון מלא ולהתמקד רק בלעודד את הקבוצה שלכם.
 
 כל מה שרצית לדעת לפני הרכישה — WearIt
@@ -1390,7 +1390,7 @@ Description: שאלות נפוצות על משלוחי דרופשיפינג, מ�
 
 ## דברו איתנו והפכו לחלק מהקבוצה — WearIt
 
-URL: https://wearit-51fd95f1.zappy5.app/contact
+URL: https://example.com/contact
 Description: צריכים עזרה בבחירת חולצת הכדורגל הבאה? צרו קשר עם צוות WearIt עוד היום! אנחנו כאן כדי להבטיח שתקבלו בדיוק את מה שאתם מחפשים, בשירות אישי וללא דיחוי.
 
 דברו איתנו והפכו לחלק מהקבוצה — WearIt
@@ -1823,7 +1823,7 @@ WearIt פועלת כחנות אונליין מובילה בתחום חולצות
 
 ## מוצרים
 
-URL: https://wearit-51fd95f1.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - WearIt
 
 מוצרים - WearIt
@@ -2077,7 +2077,7 @@ Description: המוצרים שלנו - WearIt
 
 ## עגלת קניות
 
-URL: https://wearit-51fd95f1.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - WearIt
@@ -2307,7 +2307,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://wearit-51fd95f1.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - WearIt
@@ -2723,7 +2723,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://wearit-51fd95f1.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - WearIt
@@ -2960,7 +2960,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://wearit-51fd95f1.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - WearIt
@@ -3352,7 +3352,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://wearit-51fd95f1.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - WearIt
@@ -3606,7 +3606,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://wearit-51fd95f1.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - WearIt
@@ -3889,7 +3889,7 @@ WearIt מחויבת לשביעות רצון לקוחותיה. מדיניות ז�
 
 ## פרטי המוצר
 
-URL: https://wearit-51fd95f1.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - WearIt
 
 פרטי המוצר - WearIt
@@ -4121,7 +4121,7 @@ Description: פרטי המוצר - WearIt
 
 ## מוצרים
 
-URL: https://wearit-51fd95f1.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - WearIt
 
 מוצרים - WearIt
@@ -4377,7 +4377,7 @@ Description: מוצרים - WearIt
 
 ## מדיניות פרטיות
 
-URL: https://wearit-51fd95f1.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4651,7 +4651,7 @@ WearIt ("החברה", "אנו", "שלנו") מחויבת להגן על פרטי�
 
 ## הצהרת נגישות
 
-URL: https://wearit-51fd95f1.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4934,7 +4934,7 @@ WearIt מחויבת להנגיש את השירותים לכלל הציבור. א
 
 ## תנאי שימוש
 
-URL: https://wearit-51fd95f1.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש

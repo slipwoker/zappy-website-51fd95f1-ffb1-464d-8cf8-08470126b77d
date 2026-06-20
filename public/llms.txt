@@ -7,65 +7,65 @@
 ## Pages
 
 ### בית
-https://wearit-51fd95f1.zappy5.app
+https://example.com
 חנות דרופשיפינג מובילה לחולצות כדורגל מכל הקבוצות. קנה עכשיו חולצות איכותיות בלי מלאי, משלוח מהיר וחוויית קנייה מנצחת. היכנס והלבש את התשוקה שלך עוד היום!
 
 ### אודות
-https://wearit-51fd95f1.zappy5.app/about
+https://example.com/about
 הכירו את WearIt – מותג הדרופשיפינג שמביא לכם חולצות כדורגל מקוריות ישירות למגרש הביתי. אנחנו מחברים אוהדים אמיתיים עם הלב של המשחק, בלי פשרות על איכות או שירות.
 
 ### שאלות נפוצות
-https://wearit-51fd95f1.zappy5.app/faq
+https://example.com/faq
 שאלות נפוצות על משלוחי דרופשיפינג, מידות חולצות כדורגל, החזרות ועוד. קבלו תשובות מהירות וברורות כדי לקנות בביטחון מלא ולהתמקד רק בלעודד את הקבוצה שלכם.
 
 ### צור קשר
-https://wearit-51fd95f1.zappy5.app/contact
+https://example.com/contact
 צריכים עזרה בבחירת חולצת הכדורגל הבאה? צרו קשר עם צוות WearIt עוד היום! אנחנו כאן כדי להבטיח שתקבלו בדיוק את מה שאתם מחפשים, בשירות אישי וללא דיחוי.
 
 ### Products
-https://wearit-51fd95f1.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - WearIt
 
 ### Cart
-https://wearit-51fd95f1.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://wearit-51fd95f1.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://wearit-51fd95f1.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://wearit-51fd95f1.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://wearit-51fd95f1.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://wearit-51fd95f1.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - WearIt
 
 ### Category
-https://wearit-51fd95f1.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - WearIt
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://wearit-51fd95f1.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://wearit-51fd95f1.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://wearit-51fd95f1.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -93,8 +93,8 @@ E-commerce / Dropshipping
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://wearit-51fd95f1.zappy5.app/sitemap.xml
-- Robots: https://wearit-51fd95f1.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://wearit-51fd95f1.zappy5.app/llms-full.txt
-- Products (JSON): https://wearit-51fd95f1.zappy5.app/products.json
-- Products (Google Merchant RSS): https://wearit-51fd95f1.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
